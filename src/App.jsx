@@ -16,7 +16,7 @@ function App() {
   const handleChange = (e) => {
     setProduct({ ...product, [e.target.name]: e.target.value });
   };
-const BASE_URL = 'http://localhost:8081';
+const BASE_URL = 'http://localhost:8082';
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
@@ -167,14 +167,14 @@ const BASE_URL = 'http://localhost:8081';
                 >
                   Edit
                 </button>
-                {/*
+                {
                 <button
                   className="btn btn-danger btn-sm"
                   onClick={() => deleteProduct(p.id)}
                 >
                   Delete
                 </button>
-                */}
+                }
               </td>
             </tr>
           ))}
